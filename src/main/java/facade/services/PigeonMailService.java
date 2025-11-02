@@ -1,3 +1,8 @@
+package facade.services;
+
+import facade.helpClasses.DistanceEstimate;
+import facade.helpClasses.Person;
+
 public class PigeonMailService implements DistanceEstimate {
 
     private final Subsystems.WeatherService weatherService = new Subsystems.WeatherService();

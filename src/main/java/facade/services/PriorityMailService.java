@@ -1,3 +1,8 @@
+package facade.services;
+
+import facade.helpClasses.DistanceEstimate;
+import facade.helpClasses.Person;
+
 public class PriorityMailService implements DistanceEstimate {
 
     private final Subsystems.TrackingService trackingService = new Subsystems.TrackingService();

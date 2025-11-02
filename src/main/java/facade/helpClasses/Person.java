@@ -1,3 +1,5 @@
+package facade.helpClasses;
+
 import jdk.nashorn.internal.runtime.regexp.joni.exception.ValueException;
 
 import java.util.HashMap;
@@ -33,5 +35,14 @@ public class Person {
 
     public String getLocation() {
         return location;
+    }
+
+    public static double getEuclideanDistance(Person p1, Person p2){
+        /*
+        Returns the net distance between two people
+         */
+        double deltaX = p2.coordinates[0] - p1.coordinates[0];
+        double deltaY = p2.coordinates[1] - p1.coordinates[1];
+        return Math.sqrt(deltaX * deltaX + deltaY * deltaY);
     }
 }

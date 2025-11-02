@@ -1,3 +1,7 @@
+package facade.services;
+
+import facade.helpClasses.Person;
+
 public class Subsystems {
     public static class WeatherService {
         public boolean checkForecast() {

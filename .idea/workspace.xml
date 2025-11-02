@@ -5,21 +5,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="262918fd-4446-4c94-bb53-99581c1e341d" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/DistanceEstimate.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/MessageSendingFacade.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Pair.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Person.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/PigeonMailService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/PriorityMailService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Service.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Subsystems.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/DistanceEstimate.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/facade/DistanceEstimate.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/facade/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/MessageSendingFacade.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/facade/MessageSendingFacade.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Pair.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/facade/Pair.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Person.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/facade/Person.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/PigeonMailService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/facade/PigeonMailService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/PriorityMailService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/facade/PriorityMailService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Service.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/facade/Service.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Subsystems.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/facade/Subsystems.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -67,7 +61,7 @@
 }]]></component>
   <component name="RunManager">
     <configuration name="Run Main" type="Application" factoryName="Application">
-      <option name="MAIN_CLASS_NAME" value="Main" />
+      <option name="MAIN_CLASS_NAME" value="facade.Main" />
       <module name="facade-example" />
       <method v="2">
         <option name="Make" enabled="true" />

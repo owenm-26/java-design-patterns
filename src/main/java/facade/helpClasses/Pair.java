@@ -1,3 +1,5 @@
+package facade.helpClasses;
+
 public class Pair implements Comparable<Pair> {
     public final int daysEstimate;
     public final Service serviceName;

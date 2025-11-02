@@ -1,3 +1,12 @@
+package facade;
+
+import facade.helpClasses.DistanceEstimate;
+import facade.helpClasses.Pair;
+import facade.helpClasses.Person;
+import facade.services.PigeonMailService;
+import facade.services.PriorityMailService;
+import facade.helpClasses.Service;
+
 import java.time.LocalDate;
 import java.util.HashMap;
 import java.util.PriorityQueue;
@@ -18,7 +27,7 @@ public class MessageSendingFacade {
         }
 
         // Decide what method to send the message, based on deadline
-        double euclideanDistance = getEuclideanDistance(sender, receiver);
+        double euclideanDistance = Person.getEuclideanDistance(sender, receiver);
         PriorityQueue<Pair> daysEstimateHeap = getAllSendMethodEstimates(euclideanDistance);
         Service deliveryMethod = null;
         LocalDate deliveryDate = null;
@@ -52,14 +61,6 @@ public class MessageSendingFacade {
         System.out.printf("✉️✅Sent %s's message to %s via %s. Delivery Date: %s%n",
                 sender.getName(), receiver.getName(), deliveryMethod, deliveryDate);
 
-    }
-    private static double getEuclideanDistance(Person p1, Person p2){
-        /*
-        Returns the net distance between two people
-         */
-        double deltaX = p2.coordinates[0] - p1.coordinates[0];
-        double deltaY = p2.coordinates[1] - p1.coordinates[1];
-        return Math.sqrt(deltaX * deltaX + deltaY * deltaY);
     }
 
     private PriorityQueue<Pair> getAllSendMethodEstimates(double distance){
